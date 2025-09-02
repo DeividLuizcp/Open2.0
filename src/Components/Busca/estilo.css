@@ -1,0 +1,24 @@
+.busca{
+    width: 100%;
+    max-width: 1200px;
+    margin: 24px auto 0;
+    padding: 0 32px;
+    display: flex;
+    justify-content: center;
+}
+
+.busca_input{
+    flex: 1;
+    padding: 12px 16px;
+    border-radius: 8px 0 0 8px;
+    font-size: 1rem;
+}   
+
+.busca_botao{
+    padding: 12px 24px;
+    background-color: #5943d4;
+    color: white;
+    font-size: 1rem;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+}
